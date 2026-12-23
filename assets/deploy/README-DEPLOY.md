@@ -77,3 +77,4 @@ layout: unzip it and upload the contents as-is — `vercel.json` and
 - Leads contain only what the visitor typed (name, service, message)
   plus the channel they chose. Read/delete them in the Supabase
   dashboard while signed in.
+
